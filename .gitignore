@@ -1,0 +1,17 @@
+# Wi-Fi passwords: copy firmware/include/secrets.example.h to secrets.h
+firmware/include/secrets.h
+
+# local settings
+settings.json
+server/config.json
+
+# build output and dependencies
+firmware/.pio/
+firmware/.vscode/
+node_modules/
+.expo/
+__pycache__/
+*.zip
+
+# an unzipped copy of this folder
+GY271 Viewer/
